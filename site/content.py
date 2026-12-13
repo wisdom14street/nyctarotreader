@@ -10,7 +10,7 @@ LLMS_NOTE = ('NYC Tarot Reader is a first-reading tarot service operated by Weal
              'It is not a directory: each reader it lists has a profile here, and times are reserved on that reader\'s Square scheduling page.')
 R = json.load(open(os.path.join(os.path.dirname(__file__), 'readers.json')))
 FLOOR = [('tyler-t-mann-tarot', 'Upbeat and practical, a good fit if you want concrete next steps.'),
-         ('andrea-dopewitchkira', 'Warm and talkative; reads cards and also offers longer "Witch Talk" conversations.'),
+         ('andrea-dopewitchkira', 'A transpersonal life coach; tarot and oracle card-led sessions, plus longer "Witch Talk" conversations.'),
          ('priya', 'If you would like astrology in the mix, she reads both charts and cards.'),
          ('sophia-strange', 'Gentle sessions that end with a short poem she writes for you.'),
          ('alexander-d-santiago', 'Tarot, or tarot with a quick look at your chart.'),
